@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Database
+server/src/database/*.sqlite
+server/src/database/*.sqlite-journal
+
+# Uploaded files (do not version user-uploaded images)
+server/src/uploads/*
+!server/src/uploads/.gitkeep
+
+# Build output
+client/dist/
+client/build/
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
